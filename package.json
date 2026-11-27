@@ -1,0 +1,15 @@
+{
+  "name": "workbuddy-proxy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WorkBuddy 本地多账号代理：OpenAI / Anthropic / DeepSeek 兼容接口 + 管理页（仅本机访问）",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
